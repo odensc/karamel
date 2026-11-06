@@ -8,7 +8,7 @@ export interface FetchResponse {
 	data: any;
 }
 
-const BASE_URL = "https://www.reddit.com";
+const BASE_URL = "https://oauth.reddit.com";
 
 chrome.runtime.onMessage.addListener(
 	(request: FetchRequest, _, sendResponse) => {
@@ -23,7 +23,7 @@ chrome.runtime.onMessage.addListener(
 			.catch((error) => sendResponse({ error }));
 
 		return true;
-	}
+	},
 );
 
 chrome.action.onClicked.addListener(() => chrome.runtime.openOptionsPage());

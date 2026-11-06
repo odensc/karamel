@@ -1,5 +1,7 @@
 # Karamel
 
+**Important:** For the extension to work, you must be logged into reddit.com (due to recent Reddit changes).
+
 **Karamel** is an open-source extension that adds Reddit comments to any YouTube videos you watch.
 
 [**Download for Chrome**](https://chrome.google.com/webstore/detail/halllmdjninjohpckldgkaolbhgkfnpe)
