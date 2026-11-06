@@ -1,3 +1,7 @@
+# v2.0.2
+
+-	Fix errors due to recent Reddit change by using new endpoint. Login is now required.
+
 # v2.0.1
 
 -   Fix Reddit comments not showing up when you navigate to a video from the homepage

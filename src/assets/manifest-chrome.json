@@ -4,7 +4,7 @@
 	"name": "Karamel: View Reddit comments on YouTube™",
 	"short_name": "Karamel",
 	"description": "Step up your viewing experience by embedding relevant Reddit comments under YouTube videos.",
-	"version": "2.0.1",
+	"version": "2.0.2",
 
 	"action": {
 		"default_icon": "icon-48.png"
@@ -30,5 +30,5 @@
 	},
 
 	"permissions": ["storage"],
-	"host_permissions": ["https://www.reddit.com/"]
+	"host_permissions": ["https://oauth.reddit.com/"]
 }
